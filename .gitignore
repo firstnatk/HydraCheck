@@ -1,0 +1,12 @@
+# Data created while the app runs (never upload these)
+logs/
+uploads/
+samples/
+all_results/
+__pycache__/
+*.csv
+
+# Urine photos are health data - keep the dataset off GitHub
+*.jpg
+*.jpeg
+*.png
